@@ -1,16 +1,55 @@
-# 💫 About Me:
-🔭 I’m currently working at Jengal<br>🌱 I’m currently learning Swift<br>💬 Ask me about vim, linux, javascript and TypeScript<br>
+<p align="center">
+  <a href="https://github.com/osmangokmenx/Kadraj"><img src="assets/hero.svg" width="100%" alt="Osman Gökmen, full-stack developer. I build for the web, for phones and, lately, for the Mac."></a>
+</p>
 
+Merhaba, I'm Osman, a full-stack developer from Türkiye. I run [Cliq Medya](https://cliqmedya.com), a creative agency in Konya. I build with TypeScript, React and Node.js, write Mac apps in Swift, and do most of my editing in Neovim.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/osmangokmenx) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/osmangokmenx)
+<p>
+  <a href="https://linkedin.com/in/osmangokmenx"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/osmangokmenx"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="https://cliqmedya.com"><b>cliqmedya.com</b></a>
+</p>
 
-# 💻 Tech Stack:
- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)  ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=osmangokmenx&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=osmangokmenx&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=osmangokmenx&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## <img src="https://raw.githubusercontent.com/osmangokmenx/Kadraj/main/docs/images/icon.png" width="36" align="top" alt=""> Kadraj
 
----
-[![](https://visitcount.itsvg.in/api?id=osmangokmenx&icon=0&color=12)](https://visitcount.itsvg.in)
+**Screenshots, screen recordings and measurements for the Mac.** Native Swift, free, open source, and your captures never leave your Mac.
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/osmangokmenx/Kadraj/main/docs/images/overlay.png" alt="Kadraj selecting an area of the screen"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/osmangokmenx/Kadraj/main/docs/images/measure.png" alt="Kadraj measuring distances on the screen"></td>
+  </tr>
+  <tr>
+    <td><b>Capture</b> an area, a window or a page that scrolls.</td>
+    <td><b>Measure</b> anything on screen, in pixels or points.</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/osmangokmenx/Kadraj/main/docs/images/record.png" alt="Kadraj recording options"></td>
+    <td><img src="https://raw.githubusercontent.com/osmangokmenx/Kadraj/main/docs/images/video.png" alt="Kadraj video editor"></td>
+  </tr>
+  <tr>
+    <td><b>Record</b> MP4 or GIF, up to 120 frames per second.</td>
+    <td><b>Edit</b> the video: trim, zoom, crop and export.</td>
+  </tr>
+</table>
+
+**[Download for macOS](https://github.com/osmangokmenx/Kadraj/releases/latest)** &nbsp;·&nbsp; [Source code](https://github.com/osmangokmenx/Kadraj) &nbsp;·&nbsp; [Türkçe](https://github.com/osmangokmenx/Kadraj/blob/main/README.tr.md)
+
+## Smaller tools and dotfiles
+
+<p align="center">
+  <a href="https://github.com/osmangokmenx/vim-ftp"><img src="assets/card-vim-ftp.svg" width="49%" alt="vim-ftp: send and fetch files over FTP without leaving Neovim"></a>
+  <a href="https://github.com/osmangokmenx/vscode-ftp"><img src="assets/card-vscode-ftp.svg" width="49%" alt="vscode-ftp: the same idea for VS Code, with passwords in the system keychain"></a>
+  <a href="https://github.com/osmangokmenx/init.lua"><img src="assets/card-init-lua.svg" width="49%" alt="init.lua: my Neovim setup, written in Lua"></a>
+  <a href="https://github.com/osmangokmenx/tmux"><img src="assets/card-tmux.svg" width="49%" alt="tmux: my tmux config, with vim-style pane keys and a custom status line"></a>
+</p>
+
+Also around: my [fish config](https://github.com/osmangokmenx/config.fish), a [weather app in Swift](https://github.com/osmangokmenx/swift-weather) and a [Rick and Morty app in Angular](https://github.com/osmangokmenx/rick-and-morty).
+
+## What I work with
+
+<p align="center">
+  <img src="assets/toolbox.svg" width="100%" alt="Web: TypeScript, JavaScript, React, Next.js, Tailwind CSS. Mobile and Mac: Swift, Xcode, React Native. Server: Node.js, Express, PostgreSQL, Socket.io, PHP, Nginx. Design: Illustrator, Photoshop, Sketch.">
+</p>
+
+Ask me about Vim, Linux, JavaScript or TypeScript.
